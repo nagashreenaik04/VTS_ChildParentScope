@@ -1,0 +1,8 @@
+12:21:29.989 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\EclipseWorkspace\HybridFrameworkProjects\VTS\master.xml"
+12:21:30.316 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\EclipseWorkspace\HybridFrameworkProjects\VTS\master.xml
+
+12:22:24.910 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\EclipseWorkspace\HybridFrameworkProjects\VTS\master.xml"
+12:22:25.246 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\EclipseWorkspace\HybridFrameworkProjects\VTS\master.xml
+

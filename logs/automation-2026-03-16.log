@@ -1,0 +1,79 @@
+15:26:55.488 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\EclipseWorkspace\HybridFrameworkProjects\VTS\master.xml
+
+15:27:35.412 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\EclipseWorkspace\HybridFrameworkProjects\VTS\master.xml"
+15:27:35.737 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\EclipseWorkspace\HybridFrameworkProjects\VTS\master.xml
+
+15:29:41.314 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\EclipseWorkspace\HybridFrameworkProjects\VTS\master.xml"
+15:29:41.764 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\EclipseWorkspace\HybridFrameworkProjects\VTS\master.xml
+
+15:31:45.360 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\EclipseWorkspace\HybridFrameworkProjects\VTS\master.xml"
+15:31:45.677 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\EclipseWorkspace\HybridFrameworkProjects\VTS\master.xml
+
+15:32:37.735 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\EclipseWorkspace\HybridFrameworkProjects\VTS\master.xml"
+15:32:38.047 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\EclipseWorkspace\HybridFrameworkProjects\VTS\master.xml
+
+15:43:11.303 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\EclipseWorkspace\HybridFrameworkProjects\VTS\master.xml"
+15:43:11.641 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\EclipseWorkspace\HybridFrameworkProjects\VTS\master.xml
+
+15:49:21.856 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\EclipseWorkspace\HybridFrameworkProjects\VTS\master.xml"
+15:49:22.166 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\EclipseWorkspace\HybridFrameworkProjects\VTS\master.xml
+
+15:54:25.821 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\EclipseWorkspace\HybridFrameworkProjects\VTS\master.xml"
+15:54:26.129 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\EclipseWorkspace\HybridFrameworkProjects\VTS\master.xml
+
+15:55:05.208 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\EclipseWorkspace\HybridFrameworkProjects\VTS\master.xml"
+15:55:05.521 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\EclipseWorkspace\HybridFrameworkProjects\VTS\master.xml
+
+16:01:04.314 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\EclipseWorkspace\HybridFrameworkProjects\VTS\master.xml"
+16:01:04.638 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\EclipseWorkspace\HybridFrameworkProjects\VTS\master.xml
+
+16:01:46.744 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\EclipseWorkspace\HybridFrameworkProjects\VTS\master.xml"
+16:01:47.053 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\EclipseWorkspace\HybridFrameworkProjects\VTS\master.xml
+
+16:27:46.128 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\EclipseWorkspace\HybridFrameworkProjects\VTS\master.xml"
+16:27:46.443 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\EclipseWorkspace\HybridFrameworkProjects\VTS\master.xml
+
+16:28:27.178 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\EclipseWorkspace\HybridFrameworkProjects\VTS\master.xml"
+16:28:27.488 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\EclipseWorkspace\HybridFrameworkProjects\VTS\master.xml
+
+16:32:40.955 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\EclipseWorkspace\HybridFrameworkProjects\VTS\master.xml"
+16:32:41.276 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\EclipseWorkspace\HybridFrameworkProjects\VTS\master.xml
+
+16:33:12.118 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\EclipseWorkspace\HybridFrameworkProjects\VTS\master.xml"
+16:33:12.438 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\EclipseWorkspace\HybridFrameworkProjects\VTS\master.xml
+
+16:58:36.958 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\EclipseWorkspace\HybridFrameworkProjects\VTS\master.xml"
+16:58:37.270 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\EclipseWorkspace\HybridFrameworkProjects\VTS\master.xml
+
+17:00:25.143 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\EclipseWorkspace\HybridFrameworkProjects\VTS\master.xml"
+17:00:25.461 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\EclipseWorkspace\HybridFrameworkProjects\VTS\master.xml
+
+17:01:02.179 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\EclipseWorkspace\HybridFrameworkProjects\VTS\master.xml"
+17:01:02.504 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\EclipseWorkspace\HybridFrameworkProjects\VTS\master.xml
+
+17:01:33.530 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\EclipseWorkspace\HybridFrameworkProjects\VTS\master.xml"
+17:01:33.848 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\EclipseWorkspace\HybridFrameworkProjects\VTS\master.xml
+
+17:03:23.422 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\EclipseWorkspace\HybridFrameworkProjects\VTS\master.xml"
+17:03:23.752 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\EclipseWorkspace\HybridFrameworkProjects\VTS\master.xml
+
